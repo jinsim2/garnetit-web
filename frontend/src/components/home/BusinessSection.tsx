@@ -6,16 +6,8 @@ import Image from "next/image";
 
 const BUSINESS_AREAS = [
     {
-        id: "cctv",
-        title: "CCTV & 보안 시스템",
-        desc: "AI 기반의 고해상도 지능형 CCTV와 완벽한 출입통제 시스템으로 빈틈없는 보안 환경을 구축합니다.",
-        icon: Video,
-        image: "/business/cctv.jpg",
-        tags: ["지능형 CCTV", "출입통제", "영상분석"]
-    },
-    {
         id: "network",
-        title: "네트워크 & 인프라",
+        title: "네트워크 & 보안 인프라",
         desc: "차세대 방화벽과 최신 네트워크 장비를 기반으로 빠르고 안전한 무중단 기업 통신망을 설계합니다.",
         icon: Network,
         image: "/business/network.png",
@@ -27,8 +19,17 @@ const BUSINESS_AREAS = [
         desc: "마을방송, 옥외 전광판, 민방위 경보 시스템 등 시민의 안전을 책임지는 통합 재난 예방 시스템을 구축합니다.",
         icon: AlertTriangle,
         image: "/business/disaster.png",
-        tags: ["마을방송", "옥외전광판", "재난경보"]
-    }
+        tags: ["전관방송", "옥외전광판", "재난경보"]
+    },
+    {
+        id: "cctv",
+        title: "영상 감시 체계",
+        desc: "AI 기반의 고해상도 지능형 CCTV와 완벽한 출입통제 시스템으로 빈틈없는 보안 환경을 구축합니다.",
+        icon: Video,
+        image: "/business/cctv.jpg",
+        tags: ["지능형 CCTV", "출입통제", "영상분석"]
+    },
+
 ];
 
 export default function BusinessSection() {

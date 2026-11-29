@@ -25,10 +25,11 @@ const MENU_DATA = [
         href: "/business",
         description: "물리적 보안부터 네트워크 인프라까지, 엔터프라이즈 환경을 위한 토탈 솔루션을 제공합니다.",
         cards: [
-            { title: "영상 감시 체계", href: "/business/cctv", desc: "지능형 CCTV 및 AI 통합 관제 솔루션" },
             { title: "네트워크 보안 인프라", href: "/business/network", desc: "고속, 고가용성 유무선 보안 네트워크 인프라 구축" },
             { title: "재난 예경보 시스템", href: "/business/broadcast", desc: "고해상도 방송 및 비상 경보 체계" },
             { title: "통합 유지보수", href: "/business/maintenance", desc: "365일 무중단 시스템 운영 및 전문 관리" },
+            { title: "정보통신설비 구축", href: "/business/infrastructure", desc: "안정적인 구내통신·광케이블 및 통합 정보통신설비 구축" },
+            { title: "영상 감시 체계", href: "/business/cctv", desc: "지능형 CCTV 및 AI 통합 관제 솔루션" },
         ]
     },
     {
@@ -38,10 +39,10 @@ const MENU_DATA = [
         description: "업계를 선도하는 기술력으로 탄생한 가넷의 최첨단 하드웨어와 지능형 소프트웨어 라인업을 만나보십시오.",
         cards: [
             { title: "영상감시장치", href: "/product/cctv", desc: "고성능 렌즈와 4K 센서로 24시간 빈틈없는 시야를 제공합니다." },
-            { title: "네트워크 보안장비", href: "/product/network", desc: "고속, 고안정성 보안 네트워크 환경을 구축합니다." },
-            /*{ title: "출입통제시스템", href: "/product/access-control", desc: "생체 인식 및 모바일 기반의 최첨단 출입 관리 시스템입니다." },
-            { title: "소프트웨어 및 솔루션", href: "/product/software", desc: "현장에서 검증된 안정성과 사용자 경험을 자랑하는 통합 소프트웨어입니다." },*/
-            { title: "네트워크 방송장비", href: "/product/audio", desc: "선명한 음향과 최적화된 설계로 완성도를 높입니다." },
+            /*{ title: "네트워크 보안장비", href: "/product/network", desc: "고속, 고안정성 보안 네트워크 환경을 구축합니다." },
+            { title: "출입통제시스템", href: "/product/access-control", desc: "생체 인식 및 모바일 기반의 최첨단 출입 관리 시스템입니다." },
+            { title: "소프트웨어 및 솔루션", href: "/product/software", desc: "현장에서 검증된 안정성과 사용자 경험을 자랑하는 통합 소프트웨어입니다." },
+            { title: "네트워크 방송장비", href: "/product/audio", desc: "선명한 음향과 최적화된 설계로 완성도를 높입니다." },*/
         ]
     },
     {

@@ -2,28 +2,19 @@
 
 import { useParams } from "next/navigation";
 import Link from "next/link";
-import { Camera, ShieldCheck, Radio, Wrench, CheckCircle2 } from "lucide-react";
+import { Camera, ShieldCheck, Radio, Wrench, CheckCircle2, Network } from "lucide-react";
 
 // 사업영역 탭 데이터
 const businessTabs = [
-    { id: "cctv", name: "영상 감시 체계", icon: Camera },
     { id: "network", name: "네트워크 및 보안", icon: ShieldCheck },
     { id: "broadcast", name: "재난 예경보 시스템", icon: Radio },
     { id: "maintenance", name: "통합 유지보수", icon: Wrench },
+    { id: "infrastructure", name: "정보통신설비 구축", icon: Network },
+    { id: "cctv", name: "영상 감시 체계", icon: Camera },
 ];
 
 // 시연을 위한 고퀄리티 B2B 카피라이팅 가짜 데이터
 const businessData = {
-    cctv: {
-        title: "지능형 영상 감시 체계 (CCTV)",
-        subtitle: "단순한 감시를 넘어, AI 기반의 예측 가능한 통합 관제 솔루션을 제공합니다.",
-        heroImage: "/business/cctv_2.png",
-        competencies: [
-            { title: "고해상도 무중단 모니터링", desc: "4K UHD 급 카메라와 고가용성 NVR을 연동하여 주야간 사각지대 없는 선명한 화질을 보장합니다." },
-            { title: "AI 지능형 객체 분석", desc: "차량 번호판 인식, 배회자 감지, 화재/연기 감지 등 딥러닝 기반의 알고리즘으로 사전 위험을 식별합니다." },
-            { title: "중앙 집중형 관제 센터 구축", desc: "분산된 수천 대의 카메라를 하나의 VMS(Video Management System)로 통합하여 직관적인 모니터링 환경을 제공합니다." }
-        ]
-    },
     network: {
         title: "네트워크 및 보안 인프라",
         subtitle: "강력하고 유연한 네트워크 설계로 기업과 공공기관의 데이터를 가장 안전하게 보호합니다.",
@@ -47,13 +38,34 @@ const businessData = {
     maintenance: {
         title: "SI 및 통합 유지보수",
         subtitle: "시스템 구축보다 중요한 것은 '안정적인 유지'입니다. 365일 빈틈없는 사후 관리를 약속합니다.",
-        heroImage: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2000&auto=format&fit=crop",
+        heroImage: "/business/maintenance_2.jpg",
         competencies: [
             { title: "24/7 장애 모니터링", desc: "전문 엔지니어가 고객사의 시스템 상태를 상시 모니터링하여 장애 징후를 사전에 포착하고 즉각 조치합니다." },
             { title: "정기 예방 점검 및 헬스체크", desc: "월간/분기별 꼼꼼한 시스템 점검을 통해 인프라의 최적 상태를 유지하고 상세한 기술 리포트를 제공합니다." },
             { title: "맞춤형 SI (System Integration)", desc: "고객의 비즈니스 환경과 예산을 면밀히 분석하여 최적의 하드웨어와 소프트웨어를 조합해 구축해 드립니다." }
         ]
-    }
+    },
+    infrastructure: {
+        title: "정보통신설비 구축",
+        subtitle: "모든 IT 시스템의 토대가 되는 표준화된 통신 기반 시설을 정밀하고 안전하게 시공합니다.",
+        heroImage: "/business/infrastructure_2.jpg",
+        competencies: [
+            { title: "구내통신 및 광·UTP 통합 배선", desc: "건물 내 통신실(MDF/IDF) 간 광케이블 포설부터 초고속 UTP 배선까지 확장성을 고려한 표준화 시공을 제공합니다." },
+            { title: "전산실·통신실 기반 인프라 구축", desc: "서버 랙 배치, 무정전 전원장치(UPS), 접지 및 케이블 정리 등 안정적인 장비 운용을 위한 최적의 물리 환경을 조성합니다." },
+            { title: "법규 준수 및 표준 품질 시공", desc: "정보통신공사업법 및 기술 기준을 철저히 준수하여 설계부터 시공, 시험 성적서 검증 및 사용전검사까지 완벽하게 지원합니다." }
+        ]
+    },
+    cctv: {
+        title: "영상 감시 체계",
+        subtitle: "단순한 감시를 넘어, AI 기반의 예측 가능한 통합 관제 솔루션을 제공합니다.",
+        heroImage: "/business/cctv_2.png",
+        competencies: [
+            { title: "고해상도 무중단 모니터링", desc: "4K UHD 급 카메라와 고가용성 NVR을 연동하여 주야간 사각지대 없는 선명한 화질을 보장합니다." },
+            { title: "AI 지능형 객체 분석", desc: "차량 번호판 인식, 배회자 감지, 화재/연기 감지 등 딥러닝 기반의 알고리즘으로 사전 위험을 식별합니다." },
+            { title: "중앙 집중형 관제 센터 구축", desc: "분산된 수천 대의 카메라를 하나의 VMS(Video Management System)로 통합하여 직관적인 모니터링 환경을 제공합니다." }
+        ]
+    },
+
 };
 
 export default function BusinessPage() {
@@ -61,7 +73,7 @@ export default function BusinessPage() {
     const activeCategory = (params.category as string) || "cctv";
 
     // Fallback: 이상한 주소로 들어오면 CCTV를 보여줍니다.
-    const currentData = businessData[activeCategory as keyof typeof businessData] || businessData.cctv;
+    const currentData = businessData[activeCategory as keyof typeof businessData] || businessData.network;
 
     // 부드러운 탭 스크롤 효과
     const handleTabClick = () => {
