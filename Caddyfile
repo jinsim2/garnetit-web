@@ -1,16 +1,21 @@
-# 💡 구입하신 실제 도메인 주소 입력! (자동으로 HTTPS 발급)
-garnet2014.cafe24.com {
-    # 1. /api/* 로 들어오는 요청은 백엔드 컨테이너(포트 8000)로 쏙!
+# 1. www로 접속한 사용자를 대표 도메인(garnetit.co.kr)으로 영구 리다이렉트
+www.garnetit.co.kr {
+    redir https://garnetit.co.kr{uri} permanent
+}
+
+# 2. 정식 대표 도메인 (자동 HTTPS 발급)
+garnetit.co.kr {
+    # 1) /api/* 요청은 백엔드(FastAPI)로 전달
     handle /api/* {
         reverse_proxy backend:8000
     }
 
-    # 💡 [추가] 업로드된 사진 파일도 백엔드 컨테이너(포트 8000)로 직통 연결!
+    # 2) 업로드된 파일 요청도 백엔드(FastAPI)로 전달
     handle /uploads/* {
         reverse_proxy backend:8000
     }
-    
-    # 2. 그 외 모든 사용자 접속은 프론트엔드 컨테이너(포트 3000)로 쏙!
+
+    # 3) 그 외 모든 화면 요청은 프론트엔드(Next.js)로 전달
     handle {
         reverse_proxy frontend:3000
     }

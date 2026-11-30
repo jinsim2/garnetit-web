@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
     // 💡 실서버 도메인 (추후 정식 도메인 구입 시 변경)
-    const baseUrl = 'https://garnet2014.cafe24.com'
+    const baseUrl = 'https://garnetit.co.kr'
 
     return [
         // 메인

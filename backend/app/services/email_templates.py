@@ -149,7 +149,7 @@ def get_admin_inquiry_email_html(inquiry: Inquiry) -> str:
 
                             <!-- 관리자 바로가기 버튼 -->
                             <div style="margin-top: 24px; text-align: center;">
-                                <a href="https://garnet2014.cafe24.com/garnet-adm/dashboard/boards/inquiries" 
+                                <a href="https://garnetit.co.kr/garnet-adm/dashboard/boards/inquiries" 
                                    style="display: inline-block; background-color: #2563eb; color: #ffffff; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 14px;">
                                     관리자 문의 접수함 바로가기 →
                                 </a>
