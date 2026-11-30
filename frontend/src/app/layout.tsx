@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     keywords: ["가넷정보기술", "부산 CCTV", "네트워크 구축", "방화벽", "정보통신공사", "서버 구축", "재난방송"],
     openGraph: {
         title: "가넷정보기술 - 엔터프라이즈 IT 보안 및 네트워크 인프라",
-        description: "지능형 CCTV, 방화벽, 재난예경보 시스템, 서버 구축 및 유지보수",
+        description: "네트워크 및 보안, 재난예경보 시스템, 통합 유지보수, 정보통신설비 구축, 영상감시체계",
         url: "https://garnetit.co.kr",
         siteName: "가넷정보기술",
         images: [{ url: "/og-image.png?v=2", width: 1200, height: 630, alt: "가넷정보기술 대표 썸네일" }],
