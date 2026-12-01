@@ -16,10 +16,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: `${baseUrl}/company/location`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
 
         // 사업영역
-        { url: `${baseUrl}/business/cctv`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/business/network`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/business/broadcast`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/business/maintenance`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+        { url: `${baseUrl}/business/infrastructure`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+        { url: `${baseUrl}/business/cctv`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
 
         // 제품소개
         { url: `${baseUrl}/product`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
