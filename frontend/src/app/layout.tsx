@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
     metadataBase: new URL("https://garnetit.co.kr"),  // 카톡에 공유할 때 기준이 되는 기본 도메인 주소 명시
     icons: {
-        icon: "/images/garnet_icon.png",  // PC/모바일 브라우저 탭 파비콘
-        apple: "/images/garnet_icon.png",  // 아이폰/아이패드 홈 화면 추가 시 아이콘
+        icon: "/images/garnet_icon(512).png",  // PC/모바일 브라우저 탭 파비콘
+        apple: "/images/garnet_icon(512).png",  // 아이폰/아이패드 홈 화면 추가 시 아이콘
     },
 };
 
