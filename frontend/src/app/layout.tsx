@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         description: "네트워크 및 보안, 재난예경보 시스템, 통합 유지보수, 정보통신설비 구축, 영상감시체계",
         url: "https://garnetit.co.kr",
         siteName: "가넷정보기술",
-        images: [{ url: "/og-image.png?v=2", width: 1200, height: 630, alt: "가넷정보기술 대표 썸네일" }],
+        images: [{ url: "/og-image2.png?v=2", width: 1200, height: 630, alt: "가넷정보기술 대표 썸네일" }],
         locale: "ko_KR",
         type: "website",
     },
