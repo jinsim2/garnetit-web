@@ -29,7 +29,7 @@ export default function Footer() {
                         <ul className="text-sm text-slate-400 space-y-3 font-light">
                             <li><strong className="font-semibold text-slate-300">상호명:</strong> 가넷정보기술</li>
                             <li><strong className="font-semibold text-slate-300">주소:</strong> 부산광역시 남구 남동천로 128 1227~1229호 (문현동, 부산국제금융센터2)</li>
-                            <li><strong className="font-semibold text-slate-300">대표전화:</strong> 051-925-1223</li>
+                            <li><strong className="font-semibold text-slate-300">대표전화:</strong> 051-925-1222</li>
                             <li><strong className="font-semibold text-slate-300">이메일:</strong> garnet@garnetit.co.kr</li>
                         </ul>
                     </div>

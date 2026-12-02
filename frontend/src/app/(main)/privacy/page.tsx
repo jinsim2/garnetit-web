@@ -94,7 +94,7 @@ export default function PrivacyPolicyPage() {
                         <div className="bg-slate-50 p-5 rounded-2xl border border-slate-100 space-y-1.5 text-sm">
                             <p><strong className="text-slate-900">• 상호명:</strong> (주)가넷정보기술</p>
                             <p><strong className="text-slate-900">• 주소:</strong> 부산광역시 남구 남동천로 128, 1227~1229호 (문현동, 부산국제금융센터2)</p>
-                            <p><strong className="text-slate-900">• 대표전화:</strong> 051-925-1223</p>
+                            <p><strong className="text-slate-900">• 대표전화:</strong> 051-925-1222</p>
                             <p><strong className="text-slate-900">• 이메일:</strong> garnet@garnetit.co.kr</p>
                         </div>
                     </section>
