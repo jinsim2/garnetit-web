@@ -15,7 +15,7 @@ export default function Home() {
       <HeroSection />
       <BusinessSection />
       <ProductShowcase />
-      <BannerSection />
+      {/* <BannerSection /> */}
 
     </main>
   );
