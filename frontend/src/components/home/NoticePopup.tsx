@@ -111,7 +111,7 @@ export default function NoticePopup() {
                         <div className="flex items-center gap-2 text-xs text-slate-500">
                             <PhoneCall size={14} className="text-[#C1121F]" />
                             <span>
-                                대표전화: <strong className="text-slate-800">051-925-1223</strong>
+                                대표전화: <strong className="text-slate-800">051-925-1222</strong>
                             </span>
                         </div>
                         <Link
