@@ -147,12 +147,243 @@ export default function CompanyPage() {
                                     <div className="pl-6 md:pl-0 md:w-3/4">
                                         <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
                                             <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
-                                                <span className="font-bold text-slate-800 text-lg w-16 shrink-0">12월</span>
-                                                <span className="text-slate-600 text-lg">부산시 재난예경보 시스템 고도화 사업 수주</span>
+                                                <span className="text-blue-600 text-lg">본사 사옥 확장 이전(BIFC2 12층 1227호 ~ 1229호)</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2025년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2025</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">한국정보통신기술협회 TTA Verified(하드웨어 NVR)</span>
                                             </li>
                                             <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
-                                                <span className="font-bold text-slate-800 text-lg w-16 shrink-0">05월</span>
-                                                <span className="text-slate-600 text-lg">본사 사옥 확장 이전 (부산국제금융센터)</span>
+                                                <span className="text-slate-600 text-lg">부산정보고속도로 광케이블 사업</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">파나시아 네트워크 통합 유지보수</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산광역시 내 재난 시설 및 통합관제 유지보수</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">경남 스마트팜 네트워크 및 보안장비 공사</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2024년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2024</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">직접생산등록(보안용카메라, 원격접속장치)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">조달청 다수공급자 계약 물품 계약 체결(영상감시장치)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">한국정보통신기술협회 TTA Verified(영상보안시스템용 IP 카메라)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">정보통신산업 발전 기여 국회의원 표창</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산정보고속도로 광케이블 사업</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">파나시아 네트워크 및 보안장비 구축 사업 및 유지보수</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산광역시 내 재난 시설 및 통합관제 유지보수</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2023년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2023</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">공장설립</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">직접생산등록(영상감시장치)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산정보고속도로 광케이블 사업</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산광역시 내 재난 시설 및 통합관제 유지보수</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2022년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2022</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">파나시아 네트워크 고도화 사업</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산시 국토교통부 스마트시티 통합플랫폼</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산광역시 내 재난 시설 유지보수(15건)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">통합관제센터 유지보수(금정구)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">수영구 공공와이파이 유지보수</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2021년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2021</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산스포원 복합BM 투자사업(KT)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">고신대병원 복합BM 투자사업(케이티)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산광역시 재난 시설 유지보수(12건 계약)</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">통합관제센터 유지보수(금정구)</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2020년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2020</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">가상사업자 등록</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산정보고속도로 광케이블 사업 개시(케이티)</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2019년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2019</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">국민건강보험공단 부산사하지사 사옥 통신공사 입찰 수주</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2018년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2018</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산시 재난 예경보 확충사업 수주</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2017년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2017</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산진구 다목적 CCTV 구축사업 입찰 수주</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-slate-600 text-lg">부산교통공사 2호선 IP교환기 구매 입찰 수주</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                {/* --- 2016년 --- */}
+                                <div className="mb-16 relative md:flex md:gap-12 w-full group">
+                                    {/* 회색 동그라미 */}
+                                    <div className="absolute -left-[9px] top-1.5 md:left-1/4 md:top-2 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm z-10 md:-translate-x-1/2 group-hover:scale-150 transition-transform duration-300"></div>
+
+                                    <div className="pl-6 md:pl-0 md:w-1/4 md:text-right mb-4 md:mb-0">
+                                        <h3 className="text-3xl font-black text-slate-400 tracking-tighter">2016</h3>
+                                    </div>
+
+                                    <div className="pl-6 md:pl-0 md:w-3/4">
+                                        <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">기업부설연구소 설립</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -169,8 +400,10 @@ export default function CompanyPage() {
                                     <div className="pl-6 md:pl-0 md:w-3/4">
                                         <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
                                             <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
-                                                <span className="font-bold text-slate-800 text-lg w-16 shrink-0">03월</span>
-                                                <span className="text-slate-600 text-lg">(주)가넷정보기술 법인 설립</span>
+                                                <span className="text-blue-600 text-lg">본사 사옥 이전</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">정보통신공사업 등록</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -187,8 +420,13 @@ export default function CompanyPage() {
                                     <div className="pl-6 md:pl-0 md:w-3/4">
                                         <ul className="space-y-4 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
                                             <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
-                                                <span className="font-bold text-slate-800 text-lg w-16 shrink-0">03월</span>
-                                                <span className="text-slate-600 text-lg">(주)가넷정보기술 법인 설립</span>
+                                                <span className="text-blue-600 text-lg">(주)가넷정보기술 법인 설립</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">소프트웨어 사업자 등록</span>
+                                            </li>
+                                            <li className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                                                <span className="text-blue-600 text-lg">직접생산등록(패키지소프트웨어개발 및 도입 서비스 외)</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -196,7 +434,6 @@ export default function CompanyPage() {
                             </div>
                         </div>
                     )}
-
 
 
                     {/* 3-3. 인증 및 특허 (certification) */}
