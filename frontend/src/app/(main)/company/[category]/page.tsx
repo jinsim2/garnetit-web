@@ -448,58 +448,64 @@ export default function CompanyPage() {
                                 {/* 가짜 데이터 배열로 map을 돌립니다. 
                                     실제로는 회원님이 public/cert 폴더에 넣으신 이미지 파일명을 맞춰서 쓰시면 됩니다. */}
                                 {[
-                                    { title: "직접생산확인증명서", type: "영상감시장치", date: "2023.08", image: "cert1.png" },
-                                    { title: "품질경영시스템인증", type: "ISO 9001", date: "2022.05", image: "cert2.png" },
-                                    { title: "정보통신공사업 등록", type: "기업면허", date: "2026.03", image: "cert_telecom_2026.png" },
-                                    { title: "소프트웨어사업자", type: "기업면허", date: "2015.01", image: "cert4.png" },
-                                    { title: "벤처기업확인서", type: "기업인증", date: "2021.11", image: "cert5.png" },
-                                    { title: "우수기술기업인증", type: "T-4 등급", date: "2023.02", image: "cert6.png" }
-                                ].map((cert, idx) => (
-                                    <div key={idx} className="group cursor-pointer" onClick={() => setSelectedCert({ title: cert.title, image: cert.image })}>
+                                    { title: "사업자등록증", type: "기업인증", date: "2026.02", image: "사업자등록증_2026.png" },
+                                    { title: "정보통신공사업 등록증", type: "기업면허", date: "2026.03", image: "cert_telecom_2026.png" },
+                                    { title: "소프트웨어사업자", type: "기업면허", date: "2015.01", image: "소프트웨어사업자등록증_2026.png" },
+                                    { title: "기업부설연구소", type: "기업면허", date: "2026.03", image: "기업부설연구소 인정서_2026.png" },
+                                    { title: "중소기업확인서", type: "기업인증", date: "2026.03", image: "중소기업확인서_2026.png" },
+                                    { title: "직접생산확인증명서", type: "영상감시장치", date: "2026.05", image: "직접생산증명서_영상감시장치.png" },
+                                    { title: "직접생산확인증명서", type: "원격접속장치", date: "2026.05", image: "직접생산증명서_원격접속장치.png" },
+                                    { title: "직접생산확인증명서", type: "정보인프라구축서비스", date: "2026.04", image: "직접생산증명서_정보인프라구축서비스.png" },
+                                    { title: "직접생산확인증명서", type: "빅데이터분석서비스", date: "2026.04", image: "직접생산증명서_빅데이터분석서비스.png" },
+                                    { title: "직접생산확인증명서", type: "소프트웨어유지및지원서비스", date: "2026.04", image: "직접생산증명서_소프트웨어유지및지원서비스.png" },
+                                    { title: "직접생산확인증명서", type: "정보시스템유지관리서비스", date: "2026.04", image: "직접생산증명서_정보시스템유지관리서비스.png" },
+                                    { title: "직접생산확인증명서", type: "인터넷지원개발서비스", date: "2026.04", image: "직접생산증명서_인터넷지원개발서비스.png" },
+                                    { title: "직접생산확인증명서", type: "소프트웨어개발및도입서비스", date: "2026.04", image: "직접생산증명서_패키지소프트웨어개발및도입서비스.png" },].map((cert, idx) => (
+                                        <div key={idx} className="group cursor-pointer" onClick={() => setSelectedCert({ title: cert.title, image: cert.image })}>
 
-                                        {/* 문서 이미지 영역 (호버 시 확대 + 돋보기 등장 효과) */}
-                                        <div className="bg-white border border-slate-200 rounded-2xl aspect-[3/4] overflow-hidden relative mb-5 shadow-sm group-hover:shadow-xl group-hover:border-[#C1121F]/30 transition-all duration-500 flex items-center justify-center p-4">
+                                            {/* 문서 이미지 영역 (호버 시 확대 + 돋보기 등장 효과) */}
+                                            <div className="bg-white border border-slate-200 rounded-2xl aspect-[3/4] overflow-hidden relative mb-5 shadow-sm group-hover:shadow-xl group-hover:border-[#C1121F]/30 transition-all duration-500 flex items-center justify-center p-4">
 
-                                            {/* ✨ 여기에 실제 이미지를 띄웁니다. 
+                                                {/* ✨ 여기에 실제 이미지를 띄웁니다. 
                                                 회원님의 파일 이름이 다르면 배열의 image 속성을 수정해주세요! 
                                             */}
-                                            <img
-                                                src={`/cert/${cert.image}`}
-                                                alt={cert.title}
-                                                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700"
-                                                // 이미지가 없을 때 엑스박스 대신 빈 회색 박스로 보이도록 에러 처리 (시연용 방어코드)
-                                                onError={(e) => { e.currentTarget.style.display = 'none' }}
-                                            />
+                                                <img
+                                                    src={`/cert/${cert.image}`}
+                                                    alt={cert.title}
+                                                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700"
+                                                    // 이미지가 없을 때 엑스박스 대신 빈 회색 박스로 보이도록 에러 처리 (시연용 방어코드)
+                                                    onError={(e) => { e.currentTarget.style.display = 'none' }}
+                                                />
 
-                                            {/* 이미지가 없을 때 나타나는 시연용 글자 (실제 이미지가 잘 뜨면 안보입니다) */}
-                                            <div className="absolute inset-0 bg-slate-50 flex items-center justify-center text-slate-300 font-bold text-xl -z-10">
-                                                문서 이미지
-                                            </div>
+                                                {/* 이미지가 없을 때 나타나는 시연용 글자 (실제 이미지가 잘 뜨면 안보입니다) */}
+                                                <div className="absolute inset-0 bg-slate-50 flex items-center justify-center text-slate-300 font-bold text-xl -z-10">
+                                                    문서 이미지
+                                                </div>
 
-                                            {/* 마우스 올렸을 때 나타나는 돋보기 오버레이 효과 */}
-                                            <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/5 transition-colors duration-300 flex items-center justify-center">
-                                                <div className="bg-white text-slate-800 rounded-full p-3 opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl">
-                                                    {/* 루시드 아이콘 대신 더 가벼운 SVG 하드코딩 돋보기 */}
-                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                                {/* 마우스 올렸을 때 나타나는 돋보기 오버레이 효과 */}
+                                                <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/5 transition-colors duration-300 flex items-center justify-center">
+                                                    <div className="bg-white text-slate-800 rounded-full p-3 opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl">
+                                                        {/* 루시드 아이콘 대신 더 가벼운 SVG 하드코딩 돋보기 */}
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                                    </div>
                                                 </div>
                                             </div>
-                                        </div>
-                                        {/* 하단 텍스트 영역 */}
-                                        <div className="px-2">
-                                            <div className="flex justify-between items-center mb-2">
-                                                <span className="text-xs font-bold text-[#C1121F] bg-[#C1121F]/10 px-2.5 py-1 rounded-md">
-                                                    {cert.type}
-                                                </span>
-                                                <span className="text-xs font-medium text-slate-400">
-                                                    {cert.date}
-                                                </span>
+                                            {/* 하단 텍스트 영역 */}
+                                            <div className="px-2">
+                                                <div className="flex justify-between items-center mb-2">
+                                                    <span className="text-xs font-bold text-[#C1121F] bg-[#C1121F]/10 px-2.5 py-1 rounded-md">
+                                                        {cert.type}
+                                                    </span>
+                                                    <span className="text-xs font-medium text-slate-400">
+                                                        {cert.date}
+                                                    </span>
+                                                </div>
+                                                <h3 className="text-slate-900 font-bold text-lg group-hover:text-[#C1121F] transition-colors">
+                                                    {cert.title}
+                                                </h3>
                                             </div>
-                                            <h3 className="text-slate-900 font-bold text-lg group-hover:text-[#C1121F] transition-colors">
-                                                {cert.title}
-                                            </h3>
                                         </div>
-                                    </div>
-                                ))}
+                                    ))}
                             </div>
                         </div>
                     )}
