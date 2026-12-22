@@ -1,7 +1,8 @@
 import HeroSection from "@/components/home/HeroSection";
 import BusinessSection from "@/components/home/BusinessSection";
 import ProductShowcase from "@/components/home/ProductShowcase";
-import BannerSection from "@/components/home/BannerSection";
+import PartnerSection from "@/components/home/PartnerSection";
+import ClientSection from "@/components/home/ClientSection";
 import NoticePopup from "@/components/home/NoticePopup";
 
 
@@ -15,7 +16,8 @@ export default function Home() {
       <HeroSection />
       <BusinessSection />
       <ProductShowcase />
-      {/* <BannerSection /> */}
+      {/* <PartnerSection /> */}
+      <ClientSection />
 
     </main>
   );
